@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-12-27T16:58:58.543Z",
+  "window": {
+    "start": "2026-12-27T14:58:11.000Z",
+    "end": "2026-12-30T16:58:11.000Z"
+  },
+  "countries": [
+    {
+      "code": "pe",
+      "name": "Perú",
+      "channels": 218,
+      "programmes": 22329
+    },
+    {
+      "code": "co",
+      "name": "Colombia",
+      "channels": 115,
+      "programmes": 11239
+    },
+    {
+      "code": "cl",
+      "name": "Chile",
+      "channels": 197,
+      "programmes": 19907
+    },
+    {
+      "code": "ar",
+      "name": "Argentina",
+      "channels": 134,
+      "programmes": 12468
+    }
+  ],
+  "totalChannels": 664,
+  "totalProgrammes": 65943,
+  "duplicatesRemoved": 0,
+  "overlappingProgrammes": 0
+}
