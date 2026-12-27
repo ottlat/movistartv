@@ -9,12 +9,16 @@ Guía electrónica de programación (EPG) consolidada para Movistar Perú, Colom
 - Movistar Chile
 - Movistar Argentina
 
-Este repositorio es independiente de `ottlat/pe`. No incluye GatoTV ni DIRECTV.
+Este repositorio es independiente.
 
 ## Salida
 
 - `epg.xml`: guía en formato XMLTV.
 - `epg.xml.gz`: versión comprimida para reproductores IPTV.
+
+## Guía EPG
+
+El link de la guia EPG, es de uso exclusivo del autor.
 
 ## Funcionamiento
 
